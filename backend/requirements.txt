@@ -1,0 +1,7 @@
+﻿Django==6.0.4
+djangorestframework==3.17.1
+django-cors-headers==4.9.0
+Pillow==12.2.0
+requests==2.32.4
+beautifulsoup4==4.13.5
+numpy==2.3.1
